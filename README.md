@@ -8,8 +8,8 @@ The game combines target shooting with wave-based survival. The player destroys 
 
 The project includes the following pages:
 
-- [Play 7 Years](index.html)
-- [Read the Story and Player Guide](story.html)
+- [Play 7 Years](https://caglarorhan.github.io/7Y/)
+- [Read the Story and Player Guide](https://caglarorhan.github.io/7Y/story.html)
 
 ## Project features
 
